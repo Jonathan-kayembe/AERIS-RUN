@@ -1,0 +1,35 @@
+# --- OS & IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- Frontend (Next.js) ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel
+frontend/npm-debug.log*
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# --- Backend (Django) ---
+backend/.venv/
+backend/venv/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/db.sqlite3
+backend/.env
+backend/.env.*
+
+# --- Secrets (racine) ---
+.env
+.env.local
+.env.*.local
+
+# --- Logs & misc ---
+*.log
+coverage/
+*.tsbuildinfo
